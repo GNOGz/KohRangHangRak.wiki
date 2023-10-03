@@ -36,13 +36,3 @@
 ![Screenshot 2023-10-03 191152](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4b370529-d5f6-4e1f-8919-3ff7b46fdff0)
 
 ***
-
-# ตัวละคร
-
-## นะโม
-ตัวละครหลักของเรื่องที่เราต้องสวมบทบาท ด้วยความที่ทำงานออฟฟิศมานานจึงมากด้วยประสบการณ์ชีวิตและทักษะการโลดโผน
-![1693759964893](https://github.com/GNOGz/KohRangHangRak/assets/108140200/05f4ff8a-bf00-4f3f-816f-f208d403a6e4)
-![1693760586487](https://github.com/GNOGz/KohRangHangRak/assets/108140200/ca35b59b-6a22-4a94-8d9c-631ea6ecee11)
-## คุณลุง
-คนที่นะโมพบเจอในเกาะ ช่างต่อเรือที่สามารถพาเราออกจากเกาะได้หากเรากำจัดบอสได้สำเร็จ 
-![1693659805207](https://github.com/GNOGz/KohRangHangRak/assets/108140200/7929942b-b35d-4028-9555-ddc00547c5c6)
