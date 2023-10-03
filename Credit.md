@@ -2,6 +2,7 @@
 [BG 1 : Player 1 16 Bit Arcade No Copyright Music](https://www.youtube.com/watch?v=AA2G7e8niSs&t=2s)
 
 [BG 2 (Boss Stage) :  12Tails BGM BossBattle](https://www.youtube.com/watch?v=RBSw9i61Nx0&list=PL01CB276B3738121D&index=15)
+
 [12Tails BGM MissionComplete!](https://www.youtube.com/watch?v=BbnOMxMTS7A&list=PL01CB276B3738121D&index=10)
 
 # Sound effect
