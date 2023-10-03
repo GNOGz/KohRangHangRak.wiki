@@ -2,6 +2,11 @@
 เป็นเกมแนว 2D platformer ที่ผู้เล่นจะต้องผจญภัยไปข้างหน้าเรื่อยๆ ฝ่าอุปสรรค์ต่างๆของเกมไปถึง boss stage กำจัดบอสเพื่อเคลียร์เกม ผู้เล่นจะเริ่มมาด้วย HP50 ถ้าลดเหลือ 0 ตาย และกลับมาเริ่มที่จุดเริ่มต้นหรือ checkpoint
 ![Screenshot 2023-10-03 191025](https://github.com/GNOGz/KohRangHangRak/assets/108140200/85428044-e60a-4e41-acea-14def24fda42)
 
+***
+# วิธีเล่น
+ในส่วนของวิธีการเล่น Let's go my boy ver 1 จะโดยการควบคุมตัวละครผ่านคีย์บอร์ดดังนี้
+![สมาชิก](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c1ff053c-0804-4f6e-95e3-1f63a3dd49d0)
+
 # วิธีเล่น
 ในส่วนของวิธีการเล่น Let's go my boy ver 1 จะโดยการควบคุมตัวละครผ่านคีย์บอร์ดดังนี้
 ![สมาชิก](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c1ff053c-0804-4f6e-95e3-1f63a3dd49d0)
