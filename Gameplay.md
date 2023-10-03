@@ -46,7 +46,7 @@
 ## เมาค้าง
 บริเวณที่มีแก้วเบียร์5แก้วติดกัน ถ้ากินเกิน2แก้ว นะโมจะเมาและตาย ทำให้ต้องเริ่มเกมใหม่(เบียร์ที่อื่นไม่ว่างติดกัน กินแล้วจะไม่เมา)
 ![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c0da89ca-ae58-4650-b0fa-ebeaf805b63a)
-![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/509672cb-71b9-48a3-a806-f2c77af88f75)
+![Screenshot 2023-10-03 191211](https://github.com/GNOGz/KohRangHangRak/assets/108140200/6f5ee6c7-9538-49fa-9893-1451b42fb2b6)
 
 ***
 
