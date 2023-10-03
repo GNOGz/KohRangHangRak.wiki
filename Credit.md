@@ -11,3 +11,5 @@
 # Sprite & Art design
 
 วาดและดีไซน์ตัวละครโดย [กันต์](https://github.com/GNOGz/KohRangHangRak/wiki/DEVELOPER#%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C)
+
+สามารถเข้าชมผลงานเสียงพากษ์และภาพ sprite ตัวละครได้ [ที่นี่](https://drive.google.com/drive/folders/1RXKszrVpRmYCu-alrJUagKFuDS-zHYGw?usp=drive_link)
