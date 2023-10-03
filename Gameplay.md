@@ -14,12 +14,13 @@
 
 ![Screenshot 2023-10-03 191049](https://github.com/GNOGz/KohRangHangRak/assets/108140200/34dc0bbb-2eff-414b-a19e-21b46ac32570)
 
-## ปลวก
+## Monster
+### ปลวก
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนวซ้าย-ขวา
 
 ![Screenshot 2023-10-03 191134](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bb6d104a-d88d-45d5-a57b-ac59bf281ec5)
 
-## ค้างคาว
+### ค้างคาว
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนว ขึ้น-ลง
 
 ![Screenshot 2023-10-03 191152](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4b370529-d5f6-4e1f-8919-3ff7b46fdff0)
