@@ -14,6 +14,10 @@
 
 ![Screenshot 2023-10-03 191049](https://github.com/GNOGz/KohRangHangRak/assets/108140200/34dc0bbb-2eff-414b-a19e-21b46ac32570)
 
+## ลาวา
+เมื่อสัมผัสกับลาวาตัวละครจะตายทันที 
+![Screenshot 2023-10-03 191330](https://github.com/GNOGz/KohRangHangRak/assets/108140200/cca585ea-2a5b-485f-961e-f5c12969c5e2)
+
 ## Monster
 ### ปลวก
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนวซ้าย-ขวา
