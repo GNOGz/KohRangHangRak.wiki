@@ -41,7 +41,7 @@
 หน้าตาดูเหมือน potiเพิ่มเลือด แต่เมื่อกินแล้วนะโมจะสูญเสีย 1hp
 
 ![Screenshot 2023-10-03 225341](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bceca7e5-42c9-4dcd-a3b0-b280ba11343e)
-![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/3e3781c6-54e3-4845-9don 
+![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/3e3781c6-54e3-4845-9don)
 
 ## เมาค้าง
 บริเวณที่มีแก้วเบียร์5แก้วติดกัน ถ้ากินเกิน2แก้ว นะโมจะเมาและตาย ทำให้ต้องเริ่มเกมใหม่(เบียร์ที่อื่นไม่ว่างติดกัน กินแล้วจะไม่เมา)
