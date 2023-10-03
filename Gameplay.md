@@ -36,9 +36,26 @@
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนว ขึ้น-ลง
 ![IMG_20230906_023756](https://github.com/GNOGz/KohRangHangRak/assets/108140200/50c3f8cf-8c6a-4fc2-9812-77d3e3e99099)
 ![Screenshot 2023-10-03 191152](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4b370529-d5f6-4e1f-8919-3ff7b46fdff0)
+# กับดัก
+## ยาพิษ
+หน้าตาดูเหมือน potiเพิ่มเลือด แต่เมื่อกินแล้วนะโมจะสูญเสีย 1hp
+
+![Screenshot 2023-10-03 225341](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bceca7e5-42c9-4dcd-a3b0-b280ba11343e)
+![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/3e3781c6-54e3-4845-9don 
+
+## เมาค้าง
+บริเวณที่มีแก้วเบียร์5แก้วติดกัน ถ้ากินเกิน2แก้ว นะโมจะเมาและตาย ทำให้ต้องเริ่มเกมใหม่(เบียร์ที่อื่นไม่ว่างติดกัน กินแล้วจะไม่เมา)
+![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c0da89ca-ae58-4650-b0fa-ebeaf805b63a)
 
 ***
+![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c0da89ca-ae58-4650-b0fa-ebeaf805b63a)
+
+![Uploading Screenshot 2023-10-03 191211.png…]()
+
 # บอส
+![Screenshot 2023-10-03 225341](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bceca7e5-42c9-4dcd-a3b0-b280ba11343e)
+![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/3e3781c6-54e3-4845-9d8e-8002b2daa0ee)
+
 
 ## ทางเข้าด่านบอส
 หลังจากที่เล่นมาจนสุดทาง จะพบเจอกับทางเข้าบอส จะมีการให้คำใบ้ว่าตัวบอสแพ้ไฟ
