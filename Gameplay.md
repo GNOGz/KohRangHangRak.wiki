@@ -29,12 +29,12 @@
 
 ## ปลวก
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนวซ้าย-ขวา
-
+![IMG_20230906_024710](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4dbf18bb-14d1-4ae3-b54e-235eabdf6877)
 ![Screenshot 2023-10-03 191134](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bb6d104a-d88d-45d5-a57b-ac59bf281ec5)
 
 ## ค้างคาว
 สามารถโจมตีได้ เมื่อตายจะได้รับ score 300 แต้มและมอนเตอร์จะไม่เกิดใหม่ เมื่อสัมผัสจะสูญเสีย 1 hp เคลื่อนที่ในแนว ขึ้น-ลง
-
+![IMG_20230906_023756](https://github.com/GNOGz/KohRangHangRak/assets/108140200/50c3f8cf-8c6a-4fc2-9812-77d3e3e99099)
 ![Screenshot 2023-10-03 191152](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4b370529-d5f6-4e1f-8919-3ff7b46fdff0)
 
 ***
