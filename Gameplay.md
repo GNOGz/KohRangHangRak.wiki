@@ -38,3 +38,15 @@
 ![Screenshot 2023-10-03 191152](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4b370529-d5f6-4e1f-8919-3ff7b46fdff0)
 
 ***
+# บอส
+
+## ทางเข้าด่านบอส
+หลังจากที่เล่นมาจนสุดทาง จะพบเจอกับทางเข้าบอส จะมีการให้คำใบ้ว่าตัวบอสแพ้ไฟ
+![Screenshot 2023-10-03 191403](https://github.com/GNOGz/KohRangHangRak/assets/108140200/8b56f5fb-a77f-433f-a01e-42e98c445f08)
+
+## Boss Fight
+
+***
+# หน้าต่างคำนวนคะแนน
+
+***
