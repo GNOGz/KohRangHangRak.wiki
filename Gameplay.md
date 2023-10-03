@@ -46,17 +46,11 @@
 ## เมาค้าง
 บริเวณที่มีแก้วเบียร์5แก้วติดกัน ถ้ากินเกิน2แก้ว นะโมจะเมาและตาย ทำให้ต้องเริ่มเกมใหม่(เบียร์ที่อื่นไม่ว่างติดกัน กินแล้วจะไม่เมา)
 ![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c0da89ca-ae58-4650-b0fa-ebeaf805b63a)
+![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/509672cb-71b9-48a3-a806-f2c77af88f75)
 
 ***
-![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/c0da89ca-ae58-4650-b0fa-ebeaf805b63a)
-
-![Uploading Screenshot 2023-10-03 191211.png…]()
 
 # บอส
-![Screenshot 2023-10-03 225341](https://github.com/GNOGz/KohRangHangRak/assets/108140200/bceca7e5-42c9-4dcd-a3b0-b280ba11343e)
-![Screenshot 2023-10-03 225353](https://github.com/GNOGz/KohRangHangRak/assets/108140200/3e3781c6-54e3-4845-9d8e-8002b2daa0ee)
-
-
 ## ทางเข้าด่านบอส
 หลังจากที่เล่นมาจนสุดทาง จะพบเจอกับทางเข้าบอส จะมีการให้คำใบ้ว่าตัวบอสแพ้ไฟ
 ![Screenshot 2023-10-03 191403](https://github.com/GNOGz/KohRangHangRak/assets/108140200/8b56f5fb-a77f-433f-a01e-42e98c445f08)
