@@ -1,4 +1,7 @@
-บลาๆๆๆ
+Let's go my boy ver 1 เป็นเกมที่เล่นบน scratch โดยจะควบคุมการเคลื่อนไหวของตัวละครผ่านคีย์บอร์ด โดยตัวเกมจะประกอบไปด้วย
+
+
+
 กีกี้ 1
 ![IMG_20230906_024710](https://github.com/GNOGz/KohRangHangRak/assets/108140200/4dbf18bb-14d1-4ae3-b54e-235eabdf6877)
 
