@@ -48,7 +48,18 @@
 ![Screenshot 2023-10-03 191211](https://github.com/GNOGz/KohRangHangRak/assets/108140200/6f5ee6c7-9538-49fa-9893-1451b42fb2b6)
 
 ***
+# สิ่งอำนวยความสะดวก(?)
+อะไรๆที่ทำให้เล่นเกมง่ายขึ้นนิสนุงนั่นเอง
+## ป้าย
+สามารถ interact กับป้าย แล้วป้ายจะให้ข้อมูลในการเล่นเกมเพิ่มได้
+![Screenshot 2023-10-03 191025](https://github.com/GNOGz/KohRangHangRak/assets/108140200/7b381292-5231-4e42-9820-c21d38523d4a)
+![Screenshot 2023-10-03 231624](https://github.com/GNOGz/KohRangHangRak/assets/108140200/be263528-11d7-4291-8c85-4307e1e582f0)
 
+## โพชั่น
+interact กับโพชั่นเพื่อเพิ่ม hp 1 หน่วย
+![Screenshot 2023-10-03 191211](https://github.com/GNOGz/KohRangHangRak/assets/108140200/9b86865e-c795-4419-941f-3c4838f6dcc3)
+
+***
 # บอส
 ## ทางเข้าด่านบอส
 หลังจากที่เล่นมาจนสุดทาง จะพบเจอกับทางเข้าบอส จะมีการให้คำใบ้ว่าตัวบอสแพ้ไฟ
