@@ -9,9 +9,14 @@
 ➡️[ลองเล่นเกมไบรอันผจญภัย](https://playbrian.com/)
 
 ***
+#เกมทั้ง 2 version
+เกมได้สร้างไว้ทั้งหมด 2 version โดย version 1 สร้างใน platform Scratch ควบคุมโดยใช้คีย์บอร์ด และ version ที่ 2 มีการนำเทคโนโลยี AI มาประยุกต์ เล่นเกมผ่านการเปิดกล้อง แล้วตัวเกมจะ detect สัญลักษณ์มือของผู้เล่นและนำมาเคลื่อนไหว เพื่อชดเชยความยากในการควบคุมของ version นี้ ตัวเกมจึงมีความยากที่ลดลง
+***
 
-## **หน้าตาเมนูของเกมหลังจากกดธงเขียว**
+# เล่นเกม Let's go my boy
 ![Screenshot 2023-10-03 190903](https://github.com/GNOGz/KohRangHangRak/assets/108140200/35f4abe5-288d-4825-a972-6b1c1e6873aa)
 
-มีเพียงปุ่ม start กดเพื่อเริ่มเกม
+➡️[Let's go my boy Version 1 (Scratch)](https://scratch.mit.edu/projects/892483959)
+➡️[Let's go my boy Version 2 (MIT AI BLOCK)](https://drive.google.com/drive/folders/1lzgezrEOwVF8NZtnGwFzbSjtySFpMTRZ?usp=sharing)
+
 
