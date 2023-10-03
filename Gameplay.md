@@ -15,8 +15,7 @@
 ![469](https://github.com/GNOGz/KohRangHangRak/assets/99389733/17060917-c900-40f3-8470-19aa91812636)
 * โจมตี
 ![333](https://github.com/GNOGz/KohRangHangRak/assets/99389733/df5fe6aa-8594-4afa-9428-1df347170ac2)
-
-โดยการ interact กับฉากนั้นจะใช้การโจมตีแทนการกดปุ่ม z
+* โดยการ interact กับฉากนั้นจะใช้การโจมตีแทนการกดปุ่ม z
 
 
 ***
