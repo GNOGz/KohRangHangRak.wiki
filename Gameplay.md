@@ -28,9 +28,8 @@
 # กับดัก 
 ## เมาค้าง
 เบียร์ 5 แก้วที่ติดกันตรงนี้ถ้าดื่มมากกว่า 2 แก้ว ตัวละครจะเมา ล้มพับและตาย เป็นกับดัก โดยเบียร์จากที่อื่นสามารถกินได้ตามปกติ จะไม่ทำให้ตัวละครเมา
-![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/582ca08c-eda4-4b52-ab4e-e10dac72983b)
 ![Screenshot 2023-10-03 191211](https://github.com/GNOGz/KohRangHangRak/assets/108140200/680167c3-34a9-4fac-a419-4a4f799f64d6)
-
+![Screenshot 2023-10-03 222935](https://github.com/GNOGz/KohRangHangRak/assets/108140200/582ca08c-eda4-4b52-ab4e-e10dac72983b)
 สภาพพพพพ
 
 ***
